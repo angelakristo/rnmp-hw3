@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+data/
+checkpoints/
+mlruns/
+mlflow.db
+flink-accuracy/target/
+.idea/
+.DS_Store
